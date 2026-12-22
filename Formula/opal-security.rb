@@ -3,8 +3,8 @@ require "language/node"
 class OpalSecurity < Formula
   desc "Opal allows you to centrally manage access to all of your sensitive systems"
   homepage "https://github.com/opalsecurity/opal-cli/"
-  url "https://registry.npmjs.org/opal-security/-/opal-security-5.2.0.tgz"
-  sha256 "cada339255d1b381994254f142a8f6c46e336268082bb5282af0b475802825a8"
+  url "https://registry.npmjs.org/opal-security/-/opal-security-5.2.1.tgz"
+  sha256 "74cdbe6be32e1775148e5294daed696d74d24c9397710c2c474e8427ebf3a3c7"
   license "MIT"
 
   livecheck do
